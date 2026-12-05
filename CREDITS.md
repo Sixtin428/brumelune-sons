@@ -13,3 +13,4 @@ Dossier balais/ (CC0) : pack Qvantor « Synthesized Whooshes, Transitions and Wi
 Dossier gardiens/ (CC0) : Nox_Sound (553080), morganpurkis (385098), adamgryu (336023), kyles (452645), spookymodem (202108), Spoxe (459476).
 
 Dossier maison/ (CC0, via l'API Freesound) : Rudmer_Rotteveel (502505, 502507, 502511), miekyj (326460), NachtmahrTV (553210, 553250), CastIronCarousel (216878), elliott.klein (367221), s-light (414050), Fission9 (505113, 581124), nigelcoop (75162), Q.K. (56234), chewiesmissus (244238), unfa (221528), geoneo0 (193812, 193818), SnowFightStudios (643741), titsher (204963), VKProduktion (231537), mistersherlock (159509), BonnyOrbit (380651), Paul368 (264065).
+Salon (CC0) : Greg_Surr (590161, 590168), mvVoiceActing (219778, 223851), TommasoMottera (850767), brktkrgll (856169), Reitanna (242867), Werra (231562), DRFX (441286, 338986), florianreichel (563766).
