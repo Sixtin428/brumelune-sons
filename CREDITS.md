@@ -17,3 +17,4 @@ Salon (CC0) : Greg_Surr (590161, 590168), mvVoiceActing (219778, 223851), Tommas
 Chambre d'enfant (CC0) : viktorullri (461790), FunWithSound (367493), DRFX (350763), Fission9 (583310), abstraktgenerik (233607), Breviceps (468443), Qvantor (881763).
 Bibliothèque (CC0) : ryanharding95 (272441), deleted_user (178611), SpaceJoe (484910, 484911), Anthousai (406562), Johnnyfarmer (209771), spycrah (471095), Nestra (498434), Patinmura (876684).
 Grenier (CC0) : uagadugu (222523), Aegersum (344903), icyjim (476083), JoelAudio (85568), rucisko (164730), The_Frisbee_of_Destiny (573654), Mafon2 (377552), FunWithSound (456966), colorsCrimsonTears (607407).
+Version 2 (CC0) : MindlessTrails (509539), PSOVOD (417928), mosaichorse (541635), Kneeling (473525), Breviceps (445958, 445118, 445968, 445120), Phorgador (788212), tothrec2 (596541), pillwave (423959), OwlStorm (209002), Rudmer_Rotteveel (591195), RutgerMuller (51176), szegvari (522114).
