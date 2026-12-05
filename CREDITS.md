@@ -7,3 +7,9 @@ Tous sont sous licence Creative Commons 0 (domaine public), sauf un :
 - **foret/cerf_brame_long.mp3, foret/cerf_brame_court.mp3** — « Red Deer Stag Bellowing » par naturenotesuk, https://freesound.org/people/naturenotesuk/sounds/757773/ — licence Creative Commons Attribution 4.0 (CC BY 4.0), extraits modifiés.
 
 Sources CC0 : NaturesTemper (398430), ketamineface (242057), ptrmax (134720), balloonhead (362330), lipalearning (427972), ethanchase7744 (441666), spycrah (471097), spookymodem (202102, 202091), JoelAudio (85568), _stubb (389634), dimbark1 (316797), SirBedlam (329518), 999999990 (320345), quadraslayer (398908), fribergmusic2024 (719558), qubodup (442774), russscott1 (455341), micahlg (413183), pack Qvantor « Magic Sound Effects » (46764).
+
+Dossier balais/ (CC0) : pack Qvantor « Synthesized Whooshes, Transitions and Wind » (46647), SoundsExciting « Crowd Cheering » (365132), craigsmith « Children Cheering » (438421).
+
+Dossier gardiens/ (CC0) : Nox_Sound (553080), morganpurkis (385098), adamgryu (336023), kyles (452645), spookymodem (202108), Spoxe (459476).
+
+Dossier maison/ (CC0, via l'API Freesound) : Rudmer_Rotteveel (502505, 502507, 502511), miekyj (326460), NachtmahrTV (553210, 553250), CastIronCarousel (216878), elliott.klein (367221), s-light (414050), Fission9 (505113, 581124), nigelcoop (75162), Q.K. (56234), chewiesmissus (244238), unfa (221528), geoneo0 (193812, 193818), SnowFightStudios (643741), titsher (204963), VKProduktion (231537), mistersherlock (159509), BonnyOrbit (380651), Paul368 (264065).
