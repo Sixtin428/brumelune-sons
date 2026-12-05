@@ -16,3 +16,4 @@ Dossier maison/ (CC0, via l'API Freesound) : Rudmer_Rotteveel (502505, 502507, 5
 Salon (CC0) : Greg_Surr (590161, 590168), mvVoiceActing (219778, 223851), TommasoMottera (850767), brktkrgll (856169), Reitanna (242867), Werra (231562), DRFX (441286, 338986), florianreichel (563766).
 Chambre d'enfant (CC0) : viktorullri (461790), FunWithSound (367493), DRFX (350763), Fission9 (583310), abstraktgenerik (233607), Breviceps (468443), Qvantor (881763).
 Bibliothèque (CC0) : ryanharding95 (272441), deleted_user (178611), SpaceJoe (484910, 484911), Anthousai (406562), Johnnyfarmer (209771), spycrah (471095), Nestra (498434), Patinmura (876684).
+Grenier (CC0) : uagadugu (222523), Aegersum (344903), icyjim (476083), JoelAudio (85568), rucisko (164730), The_Frisbee_of_Destiny (573654), Mafon2 (377552), FunWithSound (456966), colorsCrimsonTears (607407).
